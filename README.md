@@ -24,6 +24,10 @@ O ESP32 tem memória limitada. Não é razoável presumir que ele consiga descom
 
 Não será anunciado como leitor ZIM completo até abrir um arquivo ZIM real e validar artigos, links, imagens e acentos no hardware.
 
+## Primeiro teste BJS
+
+O arquivo `reader/brucepedia-smoke-test.js` é um teste visual inicial para Bruce 1.17. Copie-o para uma pasta de scripts no cartão SD (por exemplo, `/BruceScripts/`) e execute pelo menu Scripts. Ele testa desenho básico, texto em português e entrada pelo módulo `keyboard`. Ainda não é um leitor ZIM.
+
 ## Estrutura planejada
 
 - `reader/` — leitor executado no Bruce (BJS, se as APIs forem suficientes).
