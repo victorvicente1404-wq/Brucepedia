@@ -46,7 +46,7 @@ while (true) {
 
   if (prev || next || select || back || any) {
     count++;
-    display.fillRect(10, 145, w - 20, 58, white);
+    display.drawFillRect(10, 145, w - 20, 58, white);
     display.setTextColor(green, white);
     display.setTextSize(2);
     display.drawText("Entrada detectada!", 10, 148);
