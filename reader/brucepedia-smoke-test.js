@@ -14,8 +14,7 @@ var blue = display.color(35, 105, 190);
 var gray = display.color(215, 220, 226);
 
 display.fillScreen(white);
-display.drawFillRect(0, 0, screenW, 34, blue);
-display.setTextColor(white, blue);
+display.setTextColor(blue, white);
 display.setTextSize(2);
 display.drawText("Brucepedia", 10, 8);
 
